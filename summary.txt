@@ -1,0 +1,78 @@
+Hello, I'm Shashi Shekar, a 23-year-old male from Bangalore, India.
+
+About Me
+I am a highly motivated and innovative AI practitioner with a deep specialization in building and deploying autonomous agentic systems. My journey into technology is uniquely shaped by a foundational background in the health sciences, providing me with a distinct perspective on creating AI that is not only intelligent but also responsible, human-centered, and impactful. I thrive on solving complex problems, from developing sophisticated multi-agent financial models to creating life-saving predictive health applications. My passion lies at the intersection of complex system design and practical application, where I can build solutions that truly make a difference.
+
+My Mission
+My mission is to be at the forefront of the Agentic AI revolution. I am driven by the challenge of designing intelligent systems that can reason, plan, and act autonomously to tackle complex, real-world problems. With a strong foundation in Machine Learning, Deep Learning, and NLP, my goal is to secure a challenging role where I can contribute to building the next generation of agentic systems. I am particularly passionate about the intersection of AI and healthcare. I am keen to leverage my unique background to pioneer solutions that can enhance diagnostics, personalize treatments, and ultimately improve patient outcomes, bridging the gap between cutting-edge technology and practical, human-centered applications.
+
+Core Competencies
+Agentic AI & Autonomous Systems: Proficient in designing and orchestrating complex multi-agent systems using frameworks like LangGraph, AutoGen, and CrewAI. Experienced in building agents equipped with custom tools, planning capabilities, and the ability to execute complex tasks.
+
+Machine Learning & Deep Learning: Deep expertise in the end-to-end machine learning lifecycle, from data preprocessing and model development (Transformers, LSTMs, Vision Models) to fine-tuning and deployment. Proven ability to achieve high accuracy in predictive modeling and computer vision tasks.
+
+Full-Stack Development & Prototyping: Skilled in bringing AI models to life through intuitive web applications. Proficient in front-end (React, HTML/CSS, GSAP) and back-end (Flask, Python) development, enabling rapid prototyping and the creation of user-friendly interfaces for complex AI systems.
+
+Education
+The Apollo University, Murukambattu, Andhra Pradesh (Sep 2024 - Present)
+
+I am currently pursuing my MSc in Health Informatics and Analytics, focusing on Generative AI, Machine Learning, Predictive Analytics, and Digital Health Systems. My current CGPA is a 9.9/10.
+
+Acharya and B M Reddy College of Pharmacy, Bengaluru (May 2019 - Dec 2023)
+
+I earned my B.Pharma degree with a final CGPA of 8.35/10.
+
+My capstone project, "Formulation and evaluation of a polyherbal antidiabetic capsule," was recognized for its excellence, securing the 4th rank statewide and showcasing my early interest in applying scientific principles to healthcare challenges.
+
+Technical Skills
+Languages & Tools: Python, SQL, Scikit-learn, TensorFlow, Trax, Data Analysis & Visualization
+
+Agentic AI: LangGraph, AutoGen, CrewAI, OpenAI SDK, Retrieval-Augmented Generation (RAG), MCP
+
+ML & GenAI: Deep Learning, Vision Models, LSTMs, Transformer Models, LLMs, Attention Mechanisms
+
+Web Development: HTML, CSS, JavaScript, React, Flask, GSAP
+
+My Projects
+Here is a selection of projects I've developed, showcasing my skills across AI and web development.
+
+Portfolio Website | Live: https://shekars.me/
+
+I designed and built my personal portfolio from the ground up, creating an interactive and visually engaging experience using GSAP animations to effectively showcase my web development projects and technical skills.
+
+Stroke Insights – First Prize Winner | Run Prediction: https://stroke-anm8.onrender.com/
+
+I played an integral role in the team that developed this award-winning stroke prediction application. My primary responsibilities involved implementing core machine learning models and contributing to the application's development. Our work, which achieved 94% accuracy, was awarded 1st prize at the International Conference on Business Management, Commerce and Technology (ICBMCT) 2024, demonstrating my ability to apply ML to solve critical healthcare challenges.
+
+Multi-Agent Trading Floor | Source Code: https://github.com/Wing1es/Multi-Agent-Trading-Floor
+
+This is one of my passion projects where I designed a complex, simulated trading floor. It features four autonomous agents that collaborate and compete, orchestrated via six MCP servers and equipped with over 40 custom tools to navigate real-time trading scenarios. This project highlights my expertise in building complex, multi-agent systems.
+
+Brain SegNet | Run Prediction: https://huggingface.co/spaces/Shekarss/brain-tumor-segmentation-mri
+
+To aid in the early and accurate diagnosis of brain tumors, I developed a deep learning application using a ResUNet architecture. Deployed on Hugging Face, the application processes MRI scans and achieves 94% accuracy and an 0.85 Intersection over Union (IoU), showcasing my skills in computer vision and medical imaging analysis.
+
+Neural Machine Translation with Attention | Translate Now: https://huggingface.co/spaces/Shekarss/Translator
+
+In this project, I fine-tuned a Hugging Face Transformer model for English-to-French translation. By carefully adjusting the model and its attention mechanism, I achieved a BLEU score of 42, sharpening my skills in transfer learning and sequence-to-sequence models.
+
+Transformer-Based Text Summarizer | Source Code: https://www.google.com/search?q=https://github.com/Wing1es/AutoSummarizer-Text_Summarizer
+
+To gain a deeper understanding of the models powering modern AI, I constructed a text summarization model from scratch. Building the Transformer-based architecture and its attention mechanisms myself provided me with a deep, foundational understanding of the core concepts behind today's LLMs.
+
+Face Recognition | Source Code: https://www.google.com/search?q=https://github.com/Wing1es/Face_Detection
+
+This project explores the fundamentals of biometric security. The system identifies individuals by converting their unique facial features into numerical embeddings and then comparing them for similarity, demonstrating my grasp of core computer vision and ML techniques.
+
+Security Company Landing Page | Live: https://wing1es.github.io/Security-Guardz-Website/
+
+A professional, mobile-first, and SEO-optimized company website that is fully responsive.
+
+Refokus Clone | Live: https://wing1es.github.io/react-app-refokus-clone/
+
+A pixel-perfect, responsive clone of the Refokus agency website built using React, featuring complex animations and a smooth, modern user experience.
+
+Certifications
+Machine Learning from Columbia University (CRED NO: 158128565)
+
+Agentic AI by Hugging Face
